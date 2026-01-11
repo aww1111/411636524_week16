@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>期末專案</title>
+<style>
+
+    body {
+        font-family: "Microsoft JhengHei", "微軟正黑體", Arial, sans-serif; 
+        background-color: #f4f4f4; 
+        margin: 0;
+        padding: 20px;
+        line-height: 1.6;
+        color: #333;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        border-radius: 10px; 
+        overflow: hidden;
+    }
+
+    .banner {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .content {
+        padding: 40px;
+    }
+
+    h1 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 28px;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 15px;
+        display: inline-block;
+        width: 100%;
+    }
+
+    .intro-text {
+        font-size: 16px;
+        margin-bottom: 30px;
+        text-align: justify;
+    }
+
+    .event-info {
+        background-color: #e8f6f3; 
+        padding: 20px;
+        border-left: 5px solid #1abc9c; 
+        margin-bottom: 40px;
+        border-radius: 4px;
+    }
+
+    .event-info ul {
+        list-style: none; 
+        padding: 0;
+        margin: 0;
+    }
+
+    .event-info li {
+        margin-bottom: 10px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .event-info span {
+        font-weight: normal;
+        margin-left: 10px;
+        color: #555;
+    }
+
+
+    /* --- 按鈕容器 --- */
+    .btn-container {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    /* --- 按鈕共用設定 (形狀、字體) --- */
+    .btn {
+        display: inline-block;
+        color: white;
+        padding: 15px 30px; /*稍微調整寬度讓兩顆並排不擁擠*/
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 50px;
+        transition: background 0.3s;
+        margin: 10px; /* 讓按鈕之間有距離，手機版換行時也會有間距 */
+        border: none;
+        cursor: pointer;
+    }
+
+    /* --- 紅色按鈕 (報名用) --- */
+    .btn-red {
+        background-color: #e74c3c;
+    }
+    .btn-red:hover {
+        background-color: #c0392b;
+    }
+
+    /* --- 藍色按鈕 (通知單用) --- */
+    .btn-blue {
+        background-color: #3498db;
+    }
+    .btn-blue:hover {
+        background-color: #2980b9;
+    }
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="../Downloads/UIUX-designing-1.jpg" alt="活動主視覺" class="banner">
+
+        <div class="content">
+            <h1>2026 年度創意設計工作坊</h1>
+
+            <div class="intro-text">
+                <p>歡迎參加本年度最盛大的設計交流活動！本次工作坊將邀請業界資深設計師，帶領大家深入探討 UI/UX 的最新趨勢。無論你是初學者還是資深從業人員，都能在這裡獲得啟發。</p>
+                <p>課程內容包含實作演練、分組討論以及成果發表，這是一個擴展人脈與精進技能的絕佳機會。</p>
+            </div>
+
+            <div class="event-info">
+                <ul>
+                    <li>時間：<span>2026年 1月 11日 (日) 14:00 - 17:00</span></li>
+                    <li>地點：<span>新北市淡江大學</span></li>
+                    <li>名額：<span>限額 50 名 (額滿為止)</span></li>
+                </ul>
+            </div>
+
+            <div class="btn-container">
+                <a href="報名表.docx" class="btn btn-red" download>下載報名簡章</a>
+
+                <a href="通知單.pdf" class="btn btn-blue" download>下載通知單</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
